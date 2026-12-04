@@ -1,0 +1,79 @@
+/* ===== ПЛАНШЕТ ===== */
+@media (max-width: 1024px) {
+    .hero__title { font-size: 64px; }
+    .hero__img { height: 400px; }
+    .about__inner { grid-template-columns: 1fr; gap: 40px; }
+    .stats__grid { grid-template-columns: 1fr 1fr; }
+    .nav__list { gap: 20px; }
+    .header__btn { display: none; }
+  }
+  
+  /* ===== МОБИЛЬНЫЕ ===== */
+  @media (max-width: 767px) {
+    .container { padding: 0 20px; }
+    .header__inner { height: 64px; }
+    
+    .burger { display: flex; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; z-index: 101; }
+    .burger span { display: block; width: 24px; height: 2px; background: var(--text); transition: 0.3s; }
+    .burger.is-open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .burger.is-open span:nth-child(2) { opacity: 0; }
+    .burger.is-open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  
+    .nav { position: fixed; top: 64px; left: 0; right: 0; background: var(--bg-card); border-bottom: 1px solid var(--border); padding: 20px; transform: translateY(-150%); transition: transform 0.3s; z-index: 99; }
+    .nav.is-open { transform: translateY(0); }
+    .nav__list { flex-direction: column; gap: 16px; }
+    .nav__link { font-size: 16px; }
+  
+    .header__actions { margin-left: auto; margin-right: 15px; }
+    .theme-btn { width: 32px; height: 32px; font-size: 14px; }
+  
+    .hero__inner { grid-template-columns: 1fr; text-align: center; }
+    .hero__content { order: 1; }
+    .hero__image { order: 0; margin-bottom: 24px; }
+    .hero__title { font-size: 48px; }
+    .hero__desc { margin: 0 auto 24px; }
+    .hero__img { height: 350px; }
+  
+    .section { padding: 60px 0; }
+    .section__title { font-size: 32px; margin-bottom: 24px; }
+  
+    .timeline__item { flex-direction: column; gap: 8px; }
+    .gallery__grid { grid-template-columns: 1fr; }
+    .gallery__img { height: 250px; }
+    .big-quote { font-size: 24px; }
+  
+    .footer__inner { flex-direction: column; gap: 16px; text-align: center; }
+  }
+  @media (max-width: 767px) {
+    .footer__inner {
+      flex-direction: column;
+      gap: 16px;
+    }
+    .footer__info {
+      flex-direction: column;
+      gap: 12px;
+    }
+    .scroll-top {
+      bottom: 20px;
+      right: 20px;
+      width: 44px;
+      height: 44px;
+    }
+    .progress-circle {
+      width: 44px;
+      height: 44px;
+    }
+    .progress-bar {
+      stroke-dasharray: 113.1; /* 2 * PI * 18 (для r=18) */
+    }
+  }
+  @media (max-width: 767px) {
+    .footer__inner {
+      flex-direction: column;
+      gap: 16px;
+    }
+    .footer__info {
+      flex-direction: column;
+      gap: 12px;
+    }
+  }
